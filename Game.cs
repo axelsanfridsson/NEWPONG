@@ -43,7 +43,7 @@ public class Game
             {
                 if (random.Next(5000) == 0)
                 {
-                        e.ApplyEffect();
+                    e.ApplyEffect();
                 }
             }
             score.Render(table);

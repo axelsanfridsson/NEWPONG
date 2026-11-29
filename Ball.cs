@@ -13,8 +13,8 @@ public class Ball : IEntity
 
     public Ball(Table table, Paddle paddle1, Paddle paddle2)
     {
-        xposition = table.width / 2;
-        yposition = table.height / 2;
+        xposition = table.Width / 2;
+        yposition = table.Height / 2;
         this.paddle1 = paddle1;
         this.paddle2 = paddle2;
         this.table = table;
@@ -28,7 +28,7 @@ public class Ball : IEntity
         {
             xposition += xdirection;
             yposition += ydirection;
-            if (yposition <= 0 || yposition >= table.height - 1)
+            if (yposition <= 0 || yposition >= table.Height - 1)
             {
                 ydirection *= -1;
             }
@@ -43,8 +43,8 @@ public class Ball : IEntity
 
     public void Render(Table table)
     {
-        if (xposition >= 0 && xposition < table.width &&
-            yposition > 0 && yposition < table.height - 1)
+        if (xposition >= 0 && xposition < table.Width &&
+            yposition > 0 && yposition < table.Height - 1)
         {
             Console.SetCursorPosition(previousx, previousy);
             Console.Write(" ");
@@ -62,7 +62,7 @@ public class Ball : IEntity
             return 2;
         }
 
-        if (xposition >= table.width)
+        if (xposition >= table.Width)
         {
             return 1;
         }
@@ -72,8 +72,8 @@ public class Ball : IEntity
 
     public void Reset(Table table)
     {
-        xposition = table.width / 2;
-        yposition = table.height / 2;
+        xposition = table.Width / 2;
+        yposition = table.Height / 2;
 
         xdirection *= -1;
         ydirection = 1;

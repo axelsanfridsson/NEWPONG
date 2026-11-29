@@ -32,7 +32,7 @@ public class Score
     public void Render(Table table)
     {
         string scoreText = $"Player 1: {player1Score} | Player 2: {player2Score}";
-        int textStartPosition = (table.width - scoreText.Length) / 2;
+        int textStartPosition = (table.Width - scoreText.Length) / 2;
         Console.SetCursorPosition(textStartPosition, 1);
         Console.Write(scoreText);
     }

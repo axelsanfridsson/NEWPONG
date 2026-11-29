@@ -23,7 +23,7 @@ public class Menu
             ConsoleKey selection = Console.ReadKey(true).Key;
 
             if (selection == ConsoleKey.Q)
-                break;
+                Environment.Exit(0);
 
             if (selection == ConsoleKey.D1 || selection == ConsoleKey.NumPad1)
             {

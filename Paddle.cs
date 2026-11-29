@@ -13,7 +13,7 @@ public class Paddle : IEntity
         this.paddleSize = paddleSize;
         this.controller = controller;
         this.table = table;
-        this.yposition = table.height / 2;
+        this.yposition = table.Height / 2;
         paddleSize[0] = yposition;
 
         for (int i = 1; i < paddleSize.Length; i++)
@@ -41,7 +41,7 @@ public class Paddle : IEntity
                 paddleSize[i]--;
             }
         }
-        else if (direction == 1 && yposition + paddleSize.Length < table.height - 1)
+        else if (direction == 1 && yposition + paddleSize.Length < table.Height - 1)
         {
             yposition++;
 
