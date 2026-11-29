@@ -27,3 +27,4 @@
 /Users/axel/Downloads/PONG-main/obj/Debug/net10.0/NewPONG.pdb
 /Users/axel/Downloads/PONG-main/obj/Debug/net10.0/NewPONG.genruntimeconfig.cache
 /Users/axel/Downloads/PONG-main/obj/Debug/net10.0/ref/NewPONG.dll
+/Users/axel/Downloads/PONG-main/obj/Debug/net10.0/NewPONG.sourcelink.json
