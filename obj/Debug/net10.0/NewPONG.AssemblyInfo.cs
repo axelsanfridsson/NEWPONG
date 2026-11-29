@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NewPONG")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d8e1c17161b592bcdc657763e903546ced87c0ae")]
 [assembly: System.Reflection.AssemblyProductAttribute("NewPONG")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NewPONG")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
