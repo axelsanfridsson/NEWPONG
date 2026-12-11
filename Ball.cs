@@ -10,14 +10,16 @@ public class Ball : IEntity
     private Table table;
     private int previousx;
     private int previousy;
+    private Score score;
 
-    public Ball(Table table, Paddle paddle1, Paddle paddle2)
+    public Ball(Table table, Paddle paddle1, Paddle paddle2, Score score)
     {
         xposition = table.Width / 2;
         yposition = table.Height / 2;
         this.paddle1 = paddle1;
         this.paddle2 = paddle2;
         this.table = table;
+        this.score = score;
         this.previousx = xposition;
         this.previousy = yposition;
     }
@@ -38,10 +40,28 @@ public class Ball : IEntity
             {
                 xdirection *= -1;
             }
+            if (xposition < 0)
+            {
+                score.AddPoint(2);
+                xposition = table.Width / 2;
+                yposition = table.Height / 2;
+
+                xdirection *= -1;
+                ydirection = 1;
+            }
+            if (xposition >= table.Width)
+            {
+                score.AddPoint(1);
+                xposition = table.Width / 2;
+                yposition = table.Height / 2;
+
+                xdirection *= -1;
+                ydirection = 1;
+            }
         }
     }
 
-    public void Render(Table table)
+    public void Render()
     {
         if (xposition >= 0 && xposition < table.Width &&
             yposition > 0 && yposition < table.Height - 1)
@@ -53,30 +73,6 @@ public class Ball : IEntity
             previousx = xposition;
             previousy = yposition;
         }
-    }
-
-    public int CheckGoal(Table table)
-    {
-        if (xposition < 0)
-        {
-            return 2;
-        }
-
-        if (xposition >= table.Width)
-        {
-            return 1;
-        }
-
-        return 0;
-    }
-
-    public void Reset(Table table)
-    {
-        xposition = table.Width / 2;
-        yposition = table.Height / 2;
-
-        xdirection *= -1;
-        ydirection = 1;
     }
 
     public void SpeedUp()

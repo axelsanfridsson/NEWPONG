@@ -64,7 +64,7 @@ public class Paddle : IEntity
         return false;
     }
 
-    public void Render(Table table)
+    public void Render()
     {
         foreach (int position in previousPositions)
         {

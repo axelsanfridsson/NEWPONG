@@ -3,15 +3,13 @@ public class Game
     private IEntity[] entities = [];
     private Table table;
     private Score score;
-    private Ball ball;
     private IEffect[] effects;
     private Random random = new Random();
 
-    public Game(IEntity[] entities, Table table, Score score, Ball ball, IEffect[] effects)
+    public Game(IEntity[] entities, Table table, Score score, IEffect[] effects)
     {
         this.entities = entities;
         this.table = table;
-        this.ball = ball;
         this.score = score;
         this.effects = effects;
     }
@@ -28,16 +26,11 @@ public class Game
             foreach (IEntity obj in entities)
             {
                 obj.Update(key);
-            }
-            int scorer = ball.CheckGoal(table);
-            if (scorer != 0)
-            {
-                score.AddPoint(scorer);
-                ball.Reset(table);
+                obj.Render();
             }
             foreach (IEntity obj in entities)
             {
-                obj.Render(table);
+                obj.Render();
             }
             foreach (IEffect e in effects)
             {
